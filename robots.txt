@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://loopx-project.github.io/loopx/sitemap.xml

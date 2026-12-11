@@ -1,0 +1,20 @@
+# LoopX
+
+> LoopX is the open, local-first, stateful control plane for long-running AI agents across Codex, Claude Code, OpenCode, Antigravity, DeepSeek Harness, Pi, and custom runtimes.
+
+The canonical LoopX public website, documentation, and bilingual engineering blog are published under `https://loopx-project.github.io/loopx/`.
+
+## Primary Entry Points
+
+- [Official Website](https://loopx-project.github.io/loopx/): Product overview, interactive replays, Mac App download, and setup dialog.
+- [Agent Onboarding & Skill Guide (`skill.md`)](https://loopx-project.github.io/loopx/skill.md): Complete plain-Markdown discovery, installation, host entry, and workflow selection guide for AI agents.
+- [Project Sitemap Index (`sitemap.xml`)](https://loopx-project.github.io/loopx/sitemap.xml): Canonical sitemap index covering the public website, bilingual blog, documentation portal, and Developer Book.
+- [GitHub Repository](https://github.com/loopx-project/loopx): Canonical source code, releases, issues, and skills.
+
+## Documentation & Research
+
+- [Documentation Portal](https://loopx-project.github.io/loopx/docs/): Installation, guides, concepts, capabilities, integrations, and protocol references.
+- [Developer Book (English)](https://loopx-project.github.io/loopx/docs/book/en/): Curated learning path from control-plane foundations to project onboarding and contributions.
+- [Developer Book (简体中文)](https://loopx-project.github.io/loopx/docs/book/): 中文开发者手册与控制面课程。
+- [Engineering Blog (English)](https://loopx-project.github.io/loopx/blog/) / [技术博客 (简体中文)](https://loopx-project.github.io/loopx/blog/zh/): Architectural deep dives, OAR & TypeScript control-plane design, and long-horizon evaluation findings.
+- [SWE-Marathon Study](https://loopx-project.github.io/loopx/benchmarks/swe-marathon/) & [LHTB Study](https://loopx-project.github.io/loopx/benchmarks/lhtb/): Matched long-horizon agent evaluation briefs and limitations.
